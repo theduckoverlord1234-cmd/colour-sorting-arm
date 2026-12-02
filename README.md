@@ -15,7 +15,7 @@ This project combines custom 3D mechanical design, a custom-designed PCB, and an
   - **HX711:** 24 bit ADC module paired with a load cell for weight verification.
 - **Power Management:** XL4015 step down buck converter stepping 12V down to a stable 5V rail for servos, supported by a 1000uF radial electrolytic capacitor for transient spike filtering.
 - **Custom PCB:** Designed in KiCad with dedicated power tracks (0.75mm) and signal traces (0.25mm) plus a solid ground pour (`GND`).
-![](Docs&Financial/Schematic.png)
+![](Docs&Financial/Schematic.png),![](Docs&Financial/PCBscreenshot.png)
 
 ## 📂 Repository Contents
 - **/CAD:** Fusion 360 source files (`.f3d`) and universal STEP exports (`.step`).
